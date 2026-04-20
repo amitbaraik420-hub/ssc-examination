@@ -1,0 +1,66 @@
+.text{
+    text-align: center;
+    padding: 0px;
+    color: brown;
+}
+.contner{
+     width: 100%;
+    height: 100vh;
+    background-image:url(amit/ssc.png.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.na{
+    text-align: center;
+    font-size: x-large;
+}
+h2{
+    font-size: bold;
+    text-align: center;
+     color: tomato;
+     font-weight: bold;
+}
+
+p{
+    text-align: center;
+    font-weight: bold;
+   
+}
+.tera{
+    color:yellow;
+    position: relative;
+    bottom: 13px;
+}
+.hint{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    width: 50%;
+    border: 2px solid blueviolet;
+    text-align: center;
+    border-radius: 15px;
+}
+.kk{
+    color: aquamarine;
+}
+.images{
+  height: 60px;
+  width: 60px;
+  padding: 10px 8px;
+
+}
+.heoooo{
+    position: relative;
+    bottom: 70px;
+}
+.student{
+    width: 100%;
+    height: 200px;
+    background-image: url(amit/kkk.png.jpeg);
+     background-size: 96%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    bottom: 25px;
+}
